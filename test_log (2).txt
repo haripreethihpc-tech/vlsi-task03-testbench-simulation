@@ -1,0 +1,4 @@
+Comparison (reference model): 16 cases, 0 mismatches
+V01 | Normal input (reset=0,enable=1,a=1,b=1) | expected=1 | observed=1 | PASS
+V02 | Missing input (input_b = x) | expected=x | observed=x | PASS
+V03 | Constraint violation (input_a=2, must be 0 or 1) | expected=rejected | observed=rejected | PASS
