@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+V01,"Normal input (reset=0,enable=1,a=1,b=1)",1,1,PASS,validate_model.py reference model; testbench.v log in simulation-evidence.png
+V02,Missing input (input_b = x),x,x,PASS,validate_model.py reference model; testbench.v log in simulation-evidence.png
+V03,"Constraint violation (input_a=2, must be 0 or 1)",rejected,rejected,PASS,validate_model.py reference model; testbench.v log in simulation-evidence.png
